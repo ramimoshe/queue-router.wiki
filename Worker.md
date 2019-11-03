@@ -2,7 +2,7 @@
 
 ### Functionalities
 #### init()
-&nbsp;&nbsp;&nbsp; inititalize worker 
+&nbsp;&nbsp;&nbsp; initialize worker 
 
 #### start()
 &nbsp;&nbsp;&nbsp; start worker (start listen to queue and pull messages)
