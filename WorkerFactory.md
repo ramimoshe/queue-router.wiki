@@ -1,0 +1,28 @@
+# workerFactory
+workers generator
+
+### Functionalities
+#### create(worker_type, router, config)
+&nbsp;&nbsp;&nbsp; Create new worker
+
+### Entities
+#### Types (SQS, RabbitMQ - TBD) 
+```js
+const workerFactory = require('queue-router').workerFactory;
+// workerFactory.Types.SQS
+// workerFactory.Types.RabbitMQ
+```
+&nbsp;&nbsp;&nbsp; **SQS Config** <br />
+``` json
+{
+   "queue": {
+      "aws": {
+         "credentials": {
+            "region": "string, optional, (default from env AWS_REGION)",
+            "accessKeyId": "string, optional, (default from env AWS_ACCESS_KEY_ID)",
+            "secretAccessKey": "string, optional, (default from env secretAccessKey)"
+         },
+         "batchSize": "int, optional, (size of batch, default 10)",
+         "queueUrl": "string, required, (url to sqs)"
+}
+```
