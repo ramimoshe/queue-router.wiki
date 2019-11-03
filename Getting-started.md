@@ -2,7 +2,7 @@
 ```js
 {
    "type": "TYPE_1",
-   "content": { /* your message */ }
+   "content": /* your message, can be any type (object, string, init, ...) */
 }
 ```
 
