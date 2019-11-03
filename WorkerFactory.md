@@ -5,19 +5,19 @@
 &nbsp;&nbsp;&nbsp; Create new worker <br /><br />
 &nbsp;&nbsp;&nbsp; **Params** 
 
-1. **worker_type**: SQS, RabbitMQ - TBD
+1. worker_type: SQS, RabbitMQ - TBD
 ```js
 const workerFactory = require('queue-router').workerFactory;
 // workerFactory.Types.SQS
 // workerFactory.Types.RabbitMQ
 ```
-2. **router**: route table
+2. router: route table
 ```js
   const Router = require('queue-router').Router;
   const router = new Router();
   // ...
 ```
-3. **config**: queue configuration 
+3. config: queue configuration 
 &nbsp;&nbsp;&nbsp; <br />
 + SQS Config
 ``` js
