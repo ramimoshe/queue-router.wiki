@@ -1,4 +1,4 @@
-## workers generator
+## Workers Generator
 
 ### Functionalities
 #### create(worker_type, router, config)
