@@ -2,17 +2,24 @@
 
 ### Functionalities
 #### create(worker_type, router, config)
-&nbsp;&nbsp;&nbsp; Create new worker
-<br /><br />
+&nbsp;&nbsp;&nbsp; Create new worker <br /><br />
+&nbsp;&nbsp;&nbsp; **Params** 
 
-### Entities
-#### Types (SQS, RabbitMQ - TBD) 
+1. **worker_type**: SQS, RabbitMQ - TBD
 ```js
 const workerFactory = require('queue-router').workerFactory;
 // workerFactory.Types.SQS
 // workerFactory.Types.RabbitMQ
 ```
-&nbsp;&nbsp;&nbsp; **SQS Config** <br />
+2. **router**: route table
+```js
+  const Router = require('queue-router').Router;
+  const router = new Router();
+  // ...
+```
+3. **config**: queue configuration 
+&nbsp;&nbsp;&nbsp; <br />
++ SQS Config
 ``` js
 {
    "queue": { // object, required
