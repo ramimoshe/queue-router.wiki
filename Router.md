@@ -4,6 +4,10 @@
 &nbsp;&nbsp;&nbsp; add new route
 <br /><br />
 ### Entities
+
+#### message_type
+&nbsp;&nbsp;&nbsp; Your message type to listen to
+
 #### config_object
 &nbsp;&nbsp;&nbsp; route configuration
 ```js
