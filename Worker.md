@@ -21,6 +21,7 @@
   const workerFactory = require('queue-router').workerFactory;
   const worker = workerFactory.create(workerFactory.Types.SQS, router, config);
   worker.init().then(() => worker.start());
+
   worker.on('error', (error) => {});
   worker.on('message_error', (message_error) => {});
   worker.on('message_received', () => {});
