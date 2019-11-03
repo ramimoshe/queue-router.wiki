@@ -1,5 +1,5 @@
 ### Message Format 
-```json
+```js
 {
    "type": "TYPE_1",
    "content": { /* your message */ }
