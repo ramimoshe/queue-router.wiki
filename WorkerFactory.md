@@ -16,9 +16,9 @@ const workerFactory = require('queue-router').workerFactory;
 &nbsp;&nbsp;&nbsp; **SQS Config** <br />
 ``` js
 {
-   "queue": {
-      "aws": {
-         "credentials": {
+   "queue": { // object, required
+      "aws": { // object, required
+         "credentials": { // object, optional
             "region": "", // string, optional, (default from env AWS_REGION)
             "accessKeyId": "", // string, optional, (default from env AWS_ACCESS_KEY_ID)
             "secretAccessKey": "", // string, optional, (default from env secretAccessKey)
