@@ -1,4 +1,4 @@
-# Route Table
+## Route Table
 ### Functionalities
 #### add(message_type, config_object)
 &nbsp;&nbsp;&nbsp; add new route
